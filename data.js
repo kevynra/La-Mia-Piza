@@ -6,15 +6,15 @@
 window.LAMIA = {
   config: {
     nombre: 'La Mía Pizza',
-    whatsapp: '573017925889',            // número de pedidos (sin + ni espacios)
-    whatsappVisible: '301 792 5889',
+    whatsapp: '573234562461',            // número de pedidos (sin + ni espacios)
+    whatsappVisible: '323 456 2461',
     telefono: '3234562461',              // el que aparece en Google Maps
     telefonoVisible: '323 456 2461',
     instagram: 'lamiapizzacali',
     direccion: 'Cra. 26p #85-2 a 85-40, Marroquín II, Cali',
     referencia: 'Marroquín II, diagonal a la Cra. 26p #103',
     abre: 11,                            // hora de apertura (24h)  ← CONFIRMA ESTA HORA
-    cierra: 24,                          // 24 = medianoche
+    cierra: 23,                          // 23 = 11 p.m. (24 = medianoche)
     rating: 4.6,
     reseñas: 9,
     pagos: ['Efectivo', 'Nequi'],
