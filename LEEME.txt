@@ -1,0 +1,21 @@
+LA MIA PIZZA - SITIO WEB
+========================
+ESTRUCTURA (cada archivo es una "parte"):
+  index.html      -> estructura y textos de la pagina
+  css/style.css   -> todo el diseno y las animaciones
+  js/data.js      -> MENU, PRECIOS, TELEFONO, HORARIO (aqui editas todo)
+  js/art.js       -> ilustraciones vectoriales de productos sin foto
+  js/app.js       -> menu dinamico, carrito, pedido por WhatsApp, animaciones
+  assets/         -> imagenes (logo, pizza del hero, fotos)
+
+COMO USARLO
+  1. Descomprime el zip y abre index.html (doble clic).
+  2. Para publicarlo gratis: arrastra la carpeta a netlify.com/drop
+     o sube los archivos a GitHub Pages / Vercel.
+
+LO QUE DEBES CONFIRMAR EN js/data.js
+  - config.abre: hora de apertura (puse 11). El cierre (12 a.m.) viene de Google.
+  - Samba: la descripcion del flyer repetia la de Burrata, puse una generica.
+  - Maicitos: el flyer no muestra precio, por eso dice "Consultar".
+  - Pizza Estofada y Dulce Mia: sin precio en el flyer, se cotizan por WhatsApp.
+  - Fotos nuevas: agrega  img: 'assets/mi-foto.jpg'  al producto y listo.
